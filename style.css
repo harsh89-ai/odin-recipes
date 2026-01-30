@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(192, 203, 233);
+    padding: 10px;
+}
+
+
+h1 {
+    width: 600px;
+    text-align: center;
+    margin: 0 auto;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 55px;
+} 
+
+
+.list {
+    width: 800px;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 70px;
+    border: solid 10px rgb(37, 95, 134);
+    background-color: rgb(240, 227, 184);
+    border-radius: 20px;
+}
+    
+
+.p-c {
+    font-family: 'Courier New', Courier, monospace, Arial;
+    font-size: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    border: solid 2px rgb(37, 95, 134);
+    width: 400px;
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 40px;
+}
+
+.p1 {
+    margin-top: 40px;
+}
+
+
+.my-link:link {
+    color: rgb(255, 255, 255);
+}
+
+.my-link:hover {
+    color: rgb(22, 112, 30);  
+}
+
